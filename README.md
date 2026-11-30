@@ -14,6 +14,7 @@
 ### 🧑‍💻 Sobre mim
 
 - 🎓 Estudante na **FIAP**, focado em desenvolvimento de software
+- 💼 Estagiando na área de **desenvolvimento de software**
 - 📱 Construindo apps **web e mobile** com React, React Native e TypeScript
 - 🧩 Back-end e lógica com **C# / .NET** e **Python**
 - 📊 Explorando **dados, estatística, Machine Learning e IA Generativa**
