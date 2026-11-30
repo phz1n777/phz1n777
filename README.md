@@ -34,15 +34,6 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
 </p>
 
-### 🚀 Projetos em destaque
-
-| Projeto | Descrição | Stack |
-|---|---|---|
-| [**zela-genai**](https://github.com/phz1n777/zela-genai) | FonteBot — Generative AI for Engineering (Global Solution FIAP) | HTML · IA Generativa |
-| [**zela-devsecops-bi**](https://github.com/phz1n777/zela-devsecops-bi) | MVP, Secure DevOps e BI & Startup (Global Solution FIAP) | Python |
-| [**ChallengeMobile_2025.2**](https://github.com/phz1n777/ChallengeMobile_2025.2) | Challenge de Mobile | TypeScript · React Native |
-| [**Machine-Learning-AI**](https://github.com/phz1n777/Machine-Learning-AI) | Estudos de Machine Learning e IA | Jupyter Notebook |
-
 ### 📈 Estatísticas
 
 <p align="center">
